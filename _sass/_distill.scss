@@ -31,6 +31,10 @@ d-article {
   table {
     color: var(--global-text-color) !important;
   }
+  // distill hard-codes figcaption to rgba(0,0,0,0.6), unreadable in dark mode
+  figcaption {
+    color: var(--global-text-color-light) !important;
+  }
   h1,
   h2,
   hr,
